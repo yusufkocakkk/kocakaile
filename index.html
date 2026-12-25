@@ -27,7 +27,9 @@
     <a href="#kaynaklar">Kaynaklar</a>
   </nav>
   <div class="header-actions">
-    <span class="privacy-toggle" style="cursor:default"><span class="lock-dot" aria-hidden="true"></span><span>Kamuya açık sürüm</span></span>
+    <button class="privacy-toggle" id="privacy-toggle" type="button" aria-haspopup="dialog" aria-controls="privacy-modal">
+      <span class="lock-dot" aria-hidden="true"></span><span id="privacy-label">Aile Modu</span>
+    </button>
     <button class="nav-burger" id="nav-burger" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-nav">
       <span></span><span></span><span></span>
     </button>
@@ -81,7 +83,7 @@
       <div class="intro-copy reveal">
         <p class="eyebrow eyebrow--dark">Bir ailenin hafızası</p>
         <h2 id="intro-title">Bu müze, isimlerden çok <em>izlerin</em> peşinde.</h2>
-        <p class="lead-dark">Bir köyün 1835'teki dokuz hanesi, 1850'de Akçaabat'ta bir sülale adı, Arhavi'de doğan yeni bir kuşak ve İstanbul'da başlayan yeni bir sayfa… Bu site, belgeli kayıtlarla aile anlatılarını yan yana koyar; ikisini birbirine karıştırmaz.</p>
+        <p class="lead-dark">Bir köyün 1835'teki dokuz hanesi, 1850'de Akçaabat'ta bir sülale adı, 1962'de Arhavi'de doğan bir bebek ve 2004'te Esenler'de başlayan yeni bir kuşak… Bu site, belgeli kayıtlarla aile anlatılarını yan yana koyar; ikisini birbirine karıştırmaz.</p>
         <blockquote class="intro-quote">“Kökler toprağın altında görünmez; ama ağacın nerede duracağını onlar belirler.”</blockquote>
         <p class="muted">Aşağıdaki her bilgi, bir etiketle gelir. Etiketini okumadan hiçbir cümleyi “kesin doğru” saymayın.</p>
       </div>
@@ -94,7 +96,7 @@
           <li><span class="tag tag--rivayet">Rivayet / olasılık</span><span>“Olabilir” düzeyinde yorum. Kanıt değildir; umut verici bir izdir.</span></li>
           <li><span class="tag tag--unresolved">Çözülemedi</span><span>Kaynakların sustuğu veya çeliştiği soru.</span></li>
         </ul>
-        <div class="legend-note"><strong>Kamuya açık sürüm:</strong> Bu sitede canlı aile üyeleri anonimleştirilmiştir; adları, doğum tarihleri ve yerleri yer almaz. Aile içi ayrıntılar özel arşivde saklanır.</div>
+        <div class="legend-note"><strong>Önemli:</strong> Bu site yerel aile kullanımı içindir. Aile ağacında ve zaman tünelinde canlı kişilere ait doğum tarihleri ve yerleri <button class="link-btn" type="button" data-open-privacy>Aile Modu</button> açılmadan gizlenir. Hikâye sayfaları anlatı gereği bazı tarihleri anabilir. Kamuya açık bir ortama yüklemeden önce aile onayı alınmalıdır.</div>
       </div>
     </div>
   </section>
@@ -106,7 +108,7 @@
         <div>
           <p class="eyebrow">Zaman tüneli</p>
           <h2 id="zaman-title">Dört yüzyıl, otuz durak</h2>
-          <p class="section-lead">1591'de Hristiyan bir Kân'dan bugünkü kuşaklara. Kartların renkleri, bilginin türünü söyler.</p>
+          <p class="section-lead">1591'de Hristiyan bir Kân'dan 2004'te Esenler'de doğan bir bebeğe. Kartların renkleri, bilginin türünü söyler.</p>
         </div>
         <div class="timeline-controls">
           <button class="round-btn" id="timeline-prev" type="button" aria-label="Zaman tünelinde geri git">←</button>
@@ -299,8 +301,8 @@
           <div><strong>Aile tanıklığı</strong><span>Değerlidir, ama belge değildir; ayrı etiketlenir.</span></div>
           <div><strong>Eksikler</strong><span>“Açılmadı / okunmadı / çözülemedi” diye açıkça yazılır; tahminle doldurulmaz.</span></div>
         </div>
-        <p class="sources-links"><a class="btn btn--ghost btn--small" href="data/family.ged" download>GEDCOM indir</a> <a class="btn btn--ghost btn--small" href="data/family.json" target="_blank" rel="noopener">JSON verisini aç</a></p>
-        <p class="muted small">Bu kamuya açık sürümde canlı aile üyeleri anonimleştirilmiştir; ayrıntılı kaynakça ve araştırma notları özel aile arşivinde saklanır.</p>
+        <p class="sources-links"><a class="btn btn--primary btn--small" href="arastirma/Stage1_Arastirma_Raporu.md">Aşama 1 araştırma raporunu aç</a> <a class="btn btn--ghost btn--small" href="data/family.ged" download>GEDCOM indir</a> <a class="btn btn--ghost btn--small" href="data/family.json" target="_blank" rel="noopener">JSON verisini aç</a></p>
+        <p class="muted small">Raporun site içindeki kopyası, tam kaynakça ve “açılmadı / çözülemedi” listesi için `arastirma/Stage1_Arastirma_Raporu.md` dosyasındadır.</p>
       </div>
       <div class="sources-list reveal" id="sources-list" aria-label="Kaynakça"></div>
     </div>
@@ -315,9 +317,9 @@
       <p>Bu müze tamamlanmış bir soyağacı değil; eksikleri açıkça işaretlenmiş, büyümeye açık bir hafıza defteridir. Bir belge, bir fotoğraf, bir isim veya bir söylentiyle zenginleşebilir.</p>
       <div class="closing-actions">
         <a class="btn btn--primary" href="#agac">Aile ağacına dön</a>
-        <a class="btn btn--ghost" href="#kaynaklar">Kaynaklar ve yöntem</a>
+        <button class="btn btn--ghost" type="button" data-open-privacy>Aile Modu nedir?</button>
       </div>
-      <p class="closing-note">Kamuya açık sürüm · canlı aile üyeleri anonimleştirilmiştir · 2026</p>
+      <p class="closing-note">Yerel aile kullanımı içindir · Kamuya açık yayın için aile onayı gerekir · 2026</p>
     </div>
   </section>
 
@@ -326,10 +328,34 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div><span class="brand-mark brand-mark--small" aria-hidden="true">K</span><strong>Koçak Aile Müzesi</strong><p>Bayburt · Akçaabat · Arhavi · İstanbul</p></div>
-    <div><p>Bu site statik bir dosya olarak çalışır; sunucuya veya dış servise veri göndermez. Kamuya açık sürümde canlı aile üyeleri anonimleştirilmiştir.</p></div>
+    <div><p>Bu site statik bir dosya olarak çalışır; sunucuya veya dış servise veri göndermez. Aile Modu parolası yalnızca tarayıcıda tutulur ve gerçek bir güvenlik önlemi değildir; meraklı gözleri uzak tutar.</p></div>
     <div class="footer-links"><a href="#zaman">Zaman Tüneli</a><a href="#agac">Aile Ağacı</a><a href="#harita">Harita</a><a href="#kaynaklar">Kaynaklar</a></div>
   </div>
 </footer>
+
+<!-- PRIVACY MODAL -->
+<div class="modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+  <div class="modal-backdrop" data-close-privacy></div>
+  <div class="modal-card" role="document">
+    <button class="modal-close" type="button" data-close-privacy aria-label="Kapat">×</button>
+    <p class="eyebrow eyebrow--dark">Mahremiyet</p>
+    <h2 id="privacy-title">Aile Modu</h2>
+    <p>Aile ağacında ve zaman tünelinde canlı kişilerin doğum tarihi ve yeri, varsayılan olarak gizlenir. Aile içi görünümü açmak için parolayı girin. Bu yalnızca yerel bir perdedir; gerçek şifreleme değildir ve hikâye sayfalarını kapsamaz.</p>
+    <p class="muted small">Parola, site sahibi tarafından değiştirilebilir. Varsayılan: <code>kocak2026</code></p>
+    <form id="privacy-form" class="privacy-form" autocomplete="off">
+      <label for="privacy-pass">Parola</label>
+      <div class="privacy-row">
+        <input id="privacy-pass" name="pass" type="password" inputmode="text" placeholder="Aile parolası" required>
+        <button class="btn btn--primary btn--small" type="submit">Aç</button>
+      </div>
+      <p class="form-msg" id="privacy-msg" role="alert"></p>
+    </form>
+    <div class="modal-footer">
+      <button class="btn btn--ghost btn--small" type="button" id="privacy-lock" hidden>Kilitle</button>
+      <button class="btn btn--ghost btn--small" type="button" data-close-privacy>Kapat</button>
+    </div>
+  </div>
+</div>
 
 <noscript>
   <div class="noscript">Bu müzenin etkileşimli bölümleri JavaScript gerektirir. Hikâye sayfaları ise JavaScript olmadan da okunabilir: <a href="hayat/index.html">Hikâyeler</a>.</div>
