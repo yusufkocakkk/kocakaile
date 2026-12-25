@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "necip-kocak",
+    "kicker": "1923–1989 · Arslandede → Arhavi",
+    "title": "Necip Koçak",
+    "subtitle": "Çayın buharı, inşaatın tozu ve iki kız kardeşin babası",
+    "evidence": "Aile tanıklığı + tarihsel bağlam",
+    "teaser": "Arslandede'de doğduğu söylenen bir çocuk; Rize/Arhavi'de çay ve inşaat işçisi; iki kız kardeşin babası. Arhavi'ye uzanan yolun hikâyesi.",
+    "persons": [
+      "necip_kocak",
+      "kudret_korkmaz",
+      "seher_kocak_1955"
+    ],
+    "places": [
+      "arslandede",
+      "rize",
+      "arhavi",
+      "istanbul"
+    ],
+    "sections": [
+      {
+        "heading": "Arslandede'de başlayan hayat",
+        "label": "Aile tanıklığı",
+        "paragraphs": [
+          "Necip Koçak, 1923'te Hasan ve Seher Koçak'ın oğlu olarak dünyaya geldi. Aile anlatısına göre doğduğu yer Arslandede'ydi; kardeşi Şahbender Koçak'tı. Baba Hasan'ın ailesi aslen Yoncalı/Orsor'dan gelmiş, Seher ise Arslandede'li bir ailenin kızıydı.",
+          "Arslandede 1835'te 9 hane ve 22 erkek nüfustan ibaretti. Necip'in doğduğu 1923'te köy artık çok daha kalabalıktı; 1935 sayımında 463 kişiydi. Aile, bu küçük dağ köyünün yüzyıllık dönüşümünün içinden geliyordu."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1",
+          "K21"
+        ]
+      },
+      {
+        "heading": "Rize/Arhavi: çay ve inşaat",
+        "label": "Aile tanıklığı + tarihsel bağlam",
+        "paragraphs": [
+          "Aile anlatısına göre Necip, Rize/Arhavi'de bir çay fabrikasında gündüz, inşaat işlerinde akşam çalıştı; daha sonra Arhavi'ye yerleşti. Küçük kızı 1960'ların başında Arhavi'de doğdu. Bu, ailenin en geç o dönemde Arhavi'de olduğunu gösterir.",
+          "Resmî kayıtlar Arhavi Çay Fabrikası'nın 1963'te açıldığını, bir akademik kaynağa göre 1964'te faaliyete geçtiğini söyler. 1959'da fabrika inşa halindeydi. Dolayısıyla Necip'in aile anlatısındaki erken dönem 'çay fabrikası' çalışması, fabrikanın işletme dönemine değil, yapım dönemine denk gelmiş olabilir."
+        ],
+        "quote": "Gündüz çay fabrikasında, akşam inşaatlarda…",
+        "sources": [
+          "Aile",
+          "K14",
+          "K15",
+          "K22"
+        ]
+      },
+      {
+        "heading": "1963–64: Fabrikanın açılışı",
+        "label": "Doğrulanmış kayıt + çıkarım",
+        "paragraphs": [
+          "Arhavi Çay Fabrikası'nın ihalesi bir kaynakta 1954, bir başka kaynakta 1959 olarak geçer. ÇAYKUR'un resmî stratejik planında açılış yılı 1963'tür; ITCAC 2023 bildirisi 1964'te faaliyete geçtiğini yazar. Kaynakların çelişmesi, fabrikanın uzun bir yapım dönemi geçirdiğini gizlemez.",
+          "Necip'in bu inşaatta çalıştığına dair doğrudan bir belge yoktur. Ancak aile anlatısındaki 'çay fabrikası + inşaat' bileşimi, 1959–63 yapım dönemiyle şaşırtıcı biçimde uyumludur. Bu, bugünkü bilgilerle en güçlü 'olabilir' cümlesidir."
+        ],
+        "quote": null,
+        "sources": [
+          "K14",
+          "K15",
+          "K22",
+          "K24"
+        ]
+      },
+      {
+        "heading": "Arhavi'den İstanbul'a",
+        "label": "Aile tanıklığı / çözülemedi",
+        "paragraphs": [
+          "Necip ve Kudret'in iki kızı oldu. Kız kardeşlerden biri Seher'di (1955–2011). İki kız kardeşin çocukları yıllar sonra evlendi; böylece Necip ve Kudret, iki kuşak sonra ailenin iki tarafının da ortak büyük ebeveyni oldu.",
+          "Necip Koçak 28 Ağustos 1989'da vefat etti. Aile anlatısına göre aile yaklaşık 1960'lardan beri İstanbul'daydı; ancak yeni kuşaklar Arhavi'de ve İstanbul'da farklı tarihlerde dünyaya geldi. Bu, göçün tek seferde değil, aşamalı olduğunu düşündürür."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hasan-seher-kocak",
+    "kicker": "1895–1966 · 1904–1946 · Yoncalı? → Arslandede",
+    "title": "Hasan & Seher Koçak",
+    "subtitle": "Bir kaçışla kurulan yuva ve Yoncalı'dan geldiği söylenen bir aile",
+    "evidence": "Aile tanıklığı + tarihsel bağlam",
+    "teaser": "Arslandede'den kaçırılan bir gelin, Yoncalı'dan geldiği söylenen bir damat ve iki oğul: Şahbender ile Necip.",
+    "persons": [
+      "hasan_kocak",
+      "seher_kocak_1904",
+      "mustafa_kocak_sr",
+      "serife_kocak_sr",
+      "arif_kocak_sr",
+      "nezaket_kocak_sr",
+      "sahbender_kocak",
+      "necip_kocak"
+    ],
+    "places": [
+      "yoncali",
+      "arslandede"
+    ],
+    "sections": [
+      {
+        "heading": "Yoncalı'dan geldiği söylenen aile",
+        "label": "Aile tanıklığı / rivayet",
+        "paragraphs": [
+          "Hasan Koçak 1895'te doğdu; babası Mustafa, annesi Şerife'ydi. Aile anlatısına göre Koçak ailesinin aslı Yoncalı/Orsor'dur. Bu köy 1847–48'de 9 hane ve 17 erkek nüfustan ibaretti; 1896'da Norgâh nahiyesinde Orçor adıyla 147 erkek kayıtlıydı.",
+          "Hasan'ın babası Mustafa veya dedesinin 1847 Orsor'un 9 hanesinden biriyle ilişkili olması kronolojik olarak mümkündür. Ancak 1847 icmalinde isim yoktur; Orsor ile Orçor'un aynı köy olduğu da doğrudan belgeyle gösterilememiştir. Bu nedenle Yoncalı kökeni güçlü bir rivayet, fakat doğrulanmış bir soyağacı bağı değildir."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1",
+          "K5",
+          "K9",
+          "K23"
+        ]
+      },
+      {
+        "heading": "Arslandede'den kaçırılan gelin",
+        "label": "Aile tanıklığı",
+        "paragraphs": [
+          "Seher 1904'te Arslandede'de doğdu; babası Arif, annesi Nezaket'ti. Aile anlatısına göre Hasan, Seher'i Arslandede'den kaçırdı. Seher'in annesi bu evliliğe karşı çıktı; buna rağmen çift evlendi ve Arslandede'ye yerleşti.",
+          "Bu anlatı, Hasan'ın ailesinin Yoncalı'dan geldiği rivayetiyle birlikte düşünüldüğünde tutarlı bir tablo çizer: Hasan Yoncalı kökenli bir genç, Seher Arslandede'li bir kızdır; evlilikten sonra çift Arslandede'de kalmıştır. Fakat anlatının hiçbir ayrıntısı dönemin belgeleriyle doğrulanmamıştır."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1"
+        ]
+      },
+      {
+        "heading": "İki oğul: Şahbender ve Necip",
+        "label": "Aile tanıklığı",
+        "paragraphs": [
+          "Hasan ve Seher'in iki oğlu oldu: 1927 doğumlu Şahbender ve 1923 doğumlu Necip. Şahbender, Gülsenem Yılmaz ile evlendi; bir oğulları oldu. Necip ise Kudret Korkmaz ile evlendi; iki kızları oldu.",
+          "Seher Koçak 1946'da, Hasan Koçak 1966'da vefat etti. Oğulları üzerinden bugünkü ailenin iki ana damarı (Şahbender ve Necip) bu evlilikten doğar."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile"
+        ]
+      },
+      {
+        "heading": "Kayıp halka",
+        "label": "Çözülemedi",
+        "paragraphs": [
+          "Hasan Koçak'ın 1895 doğumu ile Arslandede'nin 1835'teki 9 hanesi arasında 60 yıllık bir boşluk vardır. Bu boşluğu dolduracak 1845 Niv, 1881–1893 ve 1900'ler–1920'ler nüfus kayıtları henüz açılmamıştır.",
+          "Hasan'ın ailesinin Yoncalı'dan Arslandede'ye ne zaman ve neden geldiği; Seher'in ailesinin Arslandede'deki hangi haneye dayandığı; Hasan'ın babası Mustafa'nın hangi Mustafa olduğu bilinmiyor. Bu sorular, bir sonraki araştırma turunun en önemli başlıklarıdır."
+        ],
+        "quote": null,
+        "sources": [
+          "K1",
+          "K23"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "battal-topsakal",
+    "kicker": "1854–1929 · Akçaabat → Taht (rivayet)",
+    "title": "Battal Topsakal",
+    "subtitle": "Taht'e gelen isim: bir doğum, bir boşluk ve bir Rus savaşı",
+    "evidence": "Aile tanıklığı + rivayet",
+    "teaser": "Akçaabat'ta Topsakaloğulları vardı. Taht'te ise 1835'te ne Battal ne de uygun yaşta bir Abdullah. Peki Topsakal kolu Taht'e ne zaman geldi?",
+    "persons": [
+      "battal_topsakal",
+      "abdullah_topsakal",
+      "pembe_topsakal_sr",
+      "durmus_topsakal",
+      "muhittin_topsakal",
+      "bunyamin_topsakal"
+    ],
+    "places": [
+      "akcaabat",
+      "taht"
+    ],
+    "sections": [
+      {
+        "heading": "1854: Bir doğum, bir boşluk",
+        "label": "Aile tanıklığı / negatif bulgu",
+        "paragraphs": [
+          "Battal Topsakal'ın 1854'te doğduğu ve 1929'da öldüğü aile bilgisidir. Babası Abdullah, annesi Pembe'dir. Doğum yeri aile kayıtlarında belirtilmemiştir. 1835 Taht nüfus defterinde Battal da yoktur; Battal'ın babası olabilecek yaşta bir Abdullah da yoktur.",
+          "1835'te Taht 29 hane ve 88 erkekten ibaretti. Battal ise 19 yıl sonra doğacaktı. Bu, ailenin Taht'e 1835'ten sonra gelmiş olabileceğini akla getirir; ancak Abdullah'ın başka bir köyde, askerde veya defterde atlanmış olması da mümkündür. Bu yüzden bu yalnızca zayıf bir çıkarımdır."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1"
+        ]
+      },
+      {
+        "heading": "Akçaabat'ta Topsakaloğulları",
+        "label": "Tarihsel bağlam",
+        "paragraphs": [
+          "1850 tarihli Akçaabat–Vakfıkebir öşür defterini değerlendiren Aygün, Nefs-i Pulathane mahallesinde varlıklı aileler arasında Çolakoğulları, Topsakaloğulları, Bağdatlıoğulları ve Serdarzâdeleri sayar. Bu, Akçaabat merkezinde Topsakal adlı bir linajın varlığını gösteren en güçlü belgeli izdir.",
+          "Ancak Aygün birey adları vermez; defterin transkripsiyonu olan Zehra Topal'ın kitabı bu aşamada açılmamıştır. 'Topsakaloğulları' 1850'de bir sülale/lakap adıdır; yasal soyadı 1934 Soyadı Kanunu ile gelmiştir. Dolayısıyla buradan Taht'in Topsakallarına doğrudan bir soyağacı bağı kurulamaz; bu bir rivayet çakışmasıdır."
+        ],
+        "quote": null,
+        "sources": [
+          "K7",
+          "K16"
+        ]
+      },
+      {
+        "heading": "Rus savaşı hangisi?",
+        "label": "Çözülemedi / rivayet",
+        "paragraphs": [
+          "Aile anlatısına göre Topsakal kolu Akçaabat'tan Taht'e gelmiştir; Rus savaşında bir kardeş Akçaabat'ta kalmış, bir ata Bayburt'a gelmiştir. Bu anlatıdaki 'Rus savaşı' belirsizdir.",
+          "1828–29 savaşında Bayburt işgal edildi, Akçaabat işgal edilmedi. 1853–56 Kırım Savaşı'nda bölgede doğrudan işgal yoktur. 1877–78 savaşında Battal 23 yaşındadır. 1916–18'de ise Akçaabat ve Bayburt birlikte işgal edildi; fakat Battal bu tarihte 62 yaşındadır. Her savaşın aile anlatısıyla kurulabileceği farklı bir bağlam vardır."
+        ],
+        "quote": null,
+        "sources": [
+          "K10",
+          "K11",
+          "K12",
+          "K13"
+        ]
+      },
+      {
+        "heading": "En olası iki senaryo",
+        "label": "Rivayet / olasılık",
+        "paragraphs": [
+          "Rivayet içi tutarlılık açısından iki senaryo öne çıkar. Birincisi: Abdullah, 1850'lerin başında Akçaabat'taki Topsakaloğulları'ndan ayrılıp Taht'e yerleşti; Battal 1854'te orada doğdu; Akçaabat'ta kalan kardeş/dal orada kaldı. İkincisi: Battal, 1877–78 savaşı sıralarında 23 yaşındayken Taht'e geldi; bir kardeşi Akçaabat'ta kaldı; Battal'ın oğlu Durmuş 1880'de Taht'te doğdu.",
+          "Her iki senaryo da 1835 Taht defterinde Battal ve uygun yaşta Abdullah bulunmamasıyla uyumludur. Hangisinin doğru olduğu bilinmez. Battal'ın oğlu Durmuş, torunu Muhittin ve torununun oğlu Bünyamin üzerinden Topsakal kolu Taht'te devam etmiştir."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K7",
+          "K10",
+          "K23"
+        ]
+      },
+      {
+        "heading": "Battal'dan bugüne",
+        "label": "Aile tanıklığı",
+        "paragraphs": [
+          "Battal'ın oğlu Durmuş Topsakal 1880–1944 arasında yaşadı; eşi Pembe'ydi. Onların oğlu Muhittin Topsakal 1908–1993 arasında yaşadı ve Nuriye Gürbüz ile evlendi. Muhittin ve Nuriye'nin oğlu Bünyamin Topsakal 1944–2018 arasında yaşadı; Seher Koçak ile evlendi ve bir kızı oldu.",
+          "Battal'ın oğlu Durmuş, torunu Muhittin ve torununun oğlu Bünyamin üzerinden Topsakal kolu Taht'te devam etmiştir. Akçaabat'tan Taht'e uzandığı söylenen yol, bugün de aynı aile hafızasında yaşıyor."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arhavi-cay-fabrikasi",
+    "kicker": "Arhavi · Artvin · 1954–1964",
+    "title": "Arhavi Çay Fabrikası",
+    "subtitle": "Bir yapım hikâyesi: 1954/1959 ihalesinden 1963–64'e",
+    "evidence": "Doğrulanmış kayıt + tarihsel bağlam",
+    "teaser": "Necip Koçak Arhavi'de çay fabrikasında çalıştıysa, fabrika henüz açılmamıştı. Peki ne yapıyordu? Cevap inşaat sahasında olabilir.",
+    "persons": [
+      "necip_kocak"
+    ],
+    "places": [
+      "arhavi",
+      "rize"
+    ],
+    "sections": [
+      {
+        "heading": "1954/1959: İhale",
+        "label": "Doğrulanmış kayıt / kaynak çelişkisi",
+        "paragraphs": [
+          "ITCAC 2023 bildirisinde Arhavi Çay Fabrikası'nın 1954 yılında ihale edildiği, 1963'te kurulduğu ve 1964'te faaliyete geçtiği yazılır. Bir haber kaynağında ise ihaleden 1959 olarak söz edilir. Resmî ÇAYKUR stratejik planı açılış yılı olarak 1963'ü verir.",
+          "İhale tarihindeki bu fark, kayıtların farklı aşamaları (ilk ihale, kesinleşme, ek sözleşmeler) anlatıyor olabilir. Bugün için kesin olan iki şey vardır: fabrika 1959'da inşa halindeydi ve 1962'de henüz işletmede değildi."
+        ],
+        "quote": null,
+        "sources": [
+          "K14",
+          "K15",
+          "K22",
+          "K24"
+        ]
+      },
+      {
+        "heading": "1959: İnşa halinde",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "Yurtoğlu'nun 2018 tarihli makalesine göre 1959 yılı itibarıyla İyidere, Hopa, Arhavi ve Sürmene çay fabrikaları inşa halindeydi; Derepazarı, Taşlıdere ve Büyükdere'deki atölyelerin 1960 kampanyasına yetiştirilmesi planlanıyordu.",
+          "Bu, Arhavi'de 1959–63 arasında yoğun bir inşaat dönemi yaşandığını gösterir. Necip Koçak'ın 'gündüz çay fabrikasında, akşam inşaatlarda' çalıştığı anlatısı, bu yapım dönemiyle doğrudan uyumludur."
+        ],
+        "quote": null,
+        "sources": [
+          "K14"
+        ]
+      },
+      {
+        "heading": "1963–64: Açılış ve faaliyet",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "ÇAYKUR Stratejik Planı'nda Arhavi Çay Fabrikası'nın açılış yılı 1963'tür. ITCAC bildirisi ise fabrikanın 1964'te faaliyete geçtiğini ve 36.171 m²'lik bir alanı kapladığını belirtir. 1963 açılış, 1964 ise fiilî üretime geçiş yılı olabilir."
+        ],
+        "quote": null,
+        "sources": [
+          "K15",
+          "K22"
+        ]
+      },
+      {
+        "heading": "Necip Koçak'ın yeri",
+        "label": "Rivayet / olasılık",
+        "paragraphs": [
+          "Necip'in kızı 1960'ların başında Arhavi'de doğdu. Bu, ailenin en geç o dönemde Arhavi'de olduğunu gösterir. Necip'in bu tarihten önce 'çay fabrikasında' çalışması, fabrikanın işletme dönemine denk gelemez; çünkü fabrika 1963'te açılmıştır.",
+          "En güçlü olasılık, Necip'in fabrikanın inşaatında çalışmış olmasıdır. İkinci olasılık, önce Rize Çay Fabrikası'nda (1947'den beri açık) çalışıp sonra Arhavi'ye taşınmış olmasıdır. Üçüncüsü, aile anlatısının 'çay fabrikası' ile 'inşaat'ı tek bir dönemde birleştirmiş olmasıdır. Hiçbiri belgeyle doğrulanmamıştır."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K14",
+          "K15",
+          "K22"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arslandede-kan",
+    "kicker": "Kân → Arslandede · Bayburt",
+    "title": "Arslandede / Kân",
+    "subtitle": "Bir köyün dört yüzyılı: Hristiyan Kân'dan Müslüman Arslandede'ye",
+    "evidence": "Doğrulanmış kayıtlar + tarihsel bağlam",
+    "teaser": "1591'de 95 Hristiyan erkek. 1642'de 24 hanenin 23'ü Hristiyan. 1835'te 9 Müslüman hane. 1876'da 35 hane, 115 erkek. Ailemiz bu 9 hanenin neresinde?",
+    "persons": [
+      "hasan_kocak",
+      "sahbender_kocak",
+      "gulsenem_yilmaz",
+      "necip_kocak",
+      "kudret_korkmaz"
+    ],
+    "places": [
+      "arslandede"
+    ],
+    "sections": [
+      {
+        "heading": "1591: Hristiyan bir köy",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "1591 tarihli 46 Numaralı Tapu Tahrir Defteri'ne göre Kân'da yalnızca gayrimüslim nüfus kaydedilmiştir: 95 Hristiyan erkek, Müslüman kaydı yoktur. Bu, Kân'ın Osmanlı'nın ilk yüzyıllarında Hristiyan bir köy olduğunu gösterir."
+        ],
+        "quote": null,
+        "sources": [
+          "K19"
+        ]
+      },
+      {
+        "heading": "1642: 24 hanenin 23'ü Hristiyan",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "1642 Bayburt avarız defterinde Kân 1 Müslüman ve 23 gayrimüslim haneden ibarettir; 1 askerî görevli kayıtlıdır. Aynı defterde Niv 50 Müslüman ve 23 gayrimüslim hanedir. Kân ile Niv'in aynı vergi çerçevesinde anılması, iki yerleşim arasındaki idari bağı gösterir.",
+          "Bu tablo, Kân'ın 1642'de hâlâ ezici çoğunlukla Hristiyan olduğunu doğrular. Ayrıca 1642 İspir avarızındaki Kan (6 Müslüman / 2 gayrimüslim) ile karıştırılmamalıdır; o İspir'in Kân'ıdır."
+        ],
+        "quote": null,
+        "sources": [
+          "K20",
+          "K6"
+        ]
+      },
+      {
+        "heading": "1835: 9 Müslüman hane",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "1835 Niv nüfus defterinde Kân artık tamamen Müslümandır: 9 hane, 22 numaralı erkek; ayrıca dört doğum kaydı vardır. Aynı yılın icmalinde de Kân 10 tüvânâ + 6 sabî + 6 müsinn = 22 erkektir. 1642'deki 24 hanenin 23'ü Hristiyanken 1835'te 9 hanenin tamamı Müslümandır; bu, köyün dinî ve demografik yapısında köklü bir dönüşüme işaret eder.",
+          "Bu dönüşümün nedeni (ihtida, göç, savaş, vergi/askerlik baskısı vb.) bu sayfada çözülemez. Ailemizin 1835'teki 9 hanenin birine dayandığı varsayılsa bile, bu hanelerin 1591–1642 Hristiyan Kânlılarının doğrudan torunları olup olmadığı bilinmez."
+        ],
+        "quote": null,
+        "sources": [
+          "K1"
+        ]
+      },
+      {
+        "heading": "1876: 35 hane, 115 erkek",
+        "label": "Doğrulanmış kayıt (ikincil aktarım)",
+        "paragraphs": [
+          "Kân, 1876'da Niv köyleriyle birlikte Bayburt'a bağlandı. Aynı tarihte köy 35 hane ve 115 Müslüman erkekten ibaretti; 5.520 kuruş aşarı, 3.081 kuruş vergisi, 210 küçükbaşı, 55 büyükbaşı ve 4 koşum hayvanı vardı.",
+          "1835'te 9 hane / 22 erkek olan köyün 41 yılda 35 hane / 115 erkeğe ulaşması güçlü bir nüfus artışına işaret eder. Ancak bu artışın doğal doğumlardan mı yoksa dışarıdan gelen hanelerden mi kaynaklandığı bu kayıttan anlaşılmaz."
+        ],
+        "quote": null,
+        "sources": [
+          "K4",
+          "K18"
+        ]
+      },
+      {
+        "heading": "1935–1950: Cumhuriyet sayımları",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "1935 sayımında Kân, Hart nahiyesine bağlı olarak 212 erkek ve 251 kadın, toplam 463 kişidir. 1950'de nüfus 546'ya çıkar. Bu dönemde köy hâlâ Hart/Aydıntepe idari çerçevesinde görünür.",
+          "Köy, 1959'da 7267 sayılı kanunla Arslandede adını aldı. Bugün Bayburt merkez ilçesine bağlıdır."
+        ],
+        "quote": null,
+        "sources": [
+          "K21"
+        ]
+      },
+      {
+        "heading": "Ailemiz 9 hanenin neresinde?",
+        "label": "Rivayet / olasılık",
+        "paragraphs": [
+          "Koçak (28-81), Korkmaz (28-23) ve Yılmaz (28-52) kolları Arslandede kütük hanelerine kayıtlıdır. Bu ailelerin ataları, 1835'teki 9 hanenin birinde yaşamış olabilir. Bu, mevcut en eski hane listesine dayanan en doğal yerel süreklilik çerçevesidir.",
+          "Ancak 1835 listesindeki adlarla bugünkü aileler arasında isim isim bir bağ kurulamamıştır. 9 haneden hangisinin Koçak, hangisinin Korkmaz veya Yılmaz olduğu bilinmez. Bu nedenle 'ailemiz bu 9 hanenin birinden geliyor olabilir' cümlesi güçlü bir olasılık, fakat kanıtlanmış bir gerçek değildir."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "yoncali-orsor",
+    "kicker": "Orsor → Yoncalı · Bayburt",
+    "title": "Yoncalı / Orsor",
+    "subtitle": "Kayıp bir köyün izinde: 9 hane, 17 erkek ve bir rivayet",
+    "evidence": "Aile tanıklığı + tarihsel bağlam",
+    "teaser": "Hasan Koçak'ın ailesinin geldiği söylenen köy. 1847'de 9 hane, 17 erkek. 1896'da belki 147 erkek. Adı Orsor'dan Yoncalı'ya dönen bir yer.",
+    "persons": [
+      "hasan_kocak",
+      "seher_kocak_1904"
+    ],
+    "places": [
+      "yoncali",
+      "arslandede"
+    ],
+    "sections": [
+      {
+        "heading": "1847–48: 9 hane, 17 erkek",
+        "label": "Doğrulanmış kayıt",
+        "paragraphs": [
+          "1847–48 İspir icmalinde Orsor, NFS.d.02757 s.37'de 9 hane ve 17 nefer olarak kayıtlıdır: 7 tüvânâ, 8 sâbi, 2 müsinn. Kayıt yalnızca icmaldir; hane reislerinin adlarını içermez.",
+          "Kullanıcıdaki 30 sayfalık NFS.d.02757 taraması bu aşamada okunamadı. Bu tarama Orsor sayfasında isim listesi içeriyorsa, Hasan Koçak'ın ailesinin kökenine dair ilk somut adlar burada bulunabilir."
+        ],
+        "quote": null,
+        "sources": [
+          "K1"
+        ]
+      },
+      {
+        "heading": "1896: Orçor 147 erkek",
+        "label": "Doğrulanmış kayıt / muhtemel eşleşme",
+        "paragraphs": [
+          "1896 tarihli İspir nüfus cetvelinde Norgâh nahiyesinde Orçor 147 erkek olarak geçer. 'Orçor' ile 'Orsor' arasındaki fark bir yazım/söyleniş farkı olabilir; ancak bu eşleşme doğrudan belgeyle gösterilmemiştir.",
+          "Aynı cetvelde Merkez nahiyesinde Kân 247 erkek vardır. O Kân, İspir'in Kân'ıdır (Özbağ); Arslandede değildir."
+        ],
+        "quote": null,
+        "sources": [
+          "K5"
+        ]
+      },
+      {
+        "heading": "Adı: Orsor'dan Yoncalı'ya",
+        "label": "Tarihsel bağlam / çözülemedi",
+        "paragraphs": [
+          "Nişanyan'da Yoncalı'nın eski adı Orsor (1910) olarak geçer; dil etiketi Ermenice'dir, kaynak 1910 tarihli Erkân-ı Harbiye haritasıdır. Nişanyan'ın anlam/etimoloji alanı boştur. Dolayısıyla 'Orsor Ermeni kökenlidir' ifadesi yalnızca bir dil sınıflandırmasına dayanır; adın anlamı bilinmez.",
+          "Köy 1956'da Bayburt'a bağlandı; 1959'da 7267 sayılı kanunla Yoncalı adını aldı. Bu idari ayrıntılar ikincil kaynaklarda geçer; Resmî Gazete metinleri bu aşamada açılmadı."
+        ],
+        "quote": null,
+        "sources": [
+          "K9",
+          "K23"
+        ]
+      },
+      {
+        "heading": "Hasan Koçak'ın kökü olabilir mi?",
+        "label": "Rivayet / olasılık",
+        "paragraphs": [
+          "Aile anlatısına göre Koçak ailesi aslen Yoncalı/Orsor'dandır. Hasan Koçak 1895'te doğdu; babası Mustafa'ydı. Mustafa'nın babası veya dedesi, 1847 Orsor'un 9 hanesinden biriyle ilişkili olabilir; aile 1896'dan önce Arslandede'ye taşınmış olabilir.",
+          "Bu senaryo, Hasan'ın Seher'i Arslandede'den alması ve oraya yerleşmesiyle de uyumludur. Ancak 1847 icmalinde isim yoktur; Orsor'un bugünkü Yoncalı olduğu kesin olsa bile Orçor eşleşmesi ve aile bağı belgeli değildir. Bu, orta güçte bir rivayettir."
+        ],
+        "quote": null,
+        "sources": [
+          "Aile",
+          "K1",
+          "K5"
+        ]
+      }
+    ]
+  }
+]
